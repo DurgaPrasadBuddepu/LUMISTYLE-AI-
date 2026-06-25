@@ -1,0 +1,6 @@
+{
+  "name": "LumiStyle AI",
+  "description": "Premium AI Unisex Beauty & Grooming Assistant - Your luxury futuristic personal grooming and styling consultant.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
